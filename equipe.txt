@@ -1,0 +1,3 @@
+Rodrigo,Desenvolvedor
+Nathália,Designer
+João,Editor
